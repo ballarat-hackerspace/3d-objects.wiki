@@ -1,3 +1,3 @@
-Welcome to the 3d-objects wiki!
+# 3d Objects
 
 * [[Filament Settings|FilamentSettings]]
