@@ -20,5 +20,6 @@ Most successful print:
 * Speed: 30mm/s
 * Bed: 100C + Elmers
 * Layer height: 0.2mm
+* Infill: 60%
 * **Print result**: 
 * **Bed adhesion**: First few layers didn't really stick, but amazingly it eventually took shape and held well enough.
